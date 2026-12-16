@@ -1,0 +1,275 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #0b0d12;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+    border-bottom: 1px solid #252a35;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: white;
+    text-decoration: none;
+}
+
+.logo span, h1 span, h2 span {
+    color: #a6f36b;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 22px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #a6f36b;
+}
+
+.hero {
+    min-height: 550px;
+    padding: 140px 10%;
+}
+
+.tag {
+    color: #a6f36b;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: 65px;
+    margin-bottom: 20px;
+}
+
+.hero h2 {
+    margin-bottom: 20px;
+}
+
+.hero p {
+    color: #aaa;
+    margin-bottom: 15px;
+    line-height: 1.7;
+}
+
+.btn {
+    display: inline-block;
+    background: #a6f36b;
+    color: #111;
+    padding: 13px 22px;
+    margin-top: 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+section:not(.hero) {
+    padding: 90px 10%;
+    border-top: 1px solid #252a35;
+}
+
+section h2 {
+    font-size: 38px;
+    margin-bottom: 30px;
+}
+
+section p {
+    color: #aaa;
+    line-height: 1.8;
+}
+
+.cards, .projects {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.cards div, .project-card {
+    background: #171c27;
+    padding: 30px;
+    border: 1px solid #303747;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.cards div:hover, .project-card:hover {
+    border-color: #a6f36b;
+    transform: translateY(-5px);
+    transition: 0.3s;
+}
+
+.project-card h3 {
+    color: #a6f36b;
+    margin-bottom: 15px;
+}
+
+.project-card p {
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.tech {
+    color: #a6f36b !important;
+}
+
+.project-card a, .contact-links a {
+    color: #a6f36b;
+    text-decoration: none;
+}
+
+.contact-links {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.contact-links a {
+    background: #171c27;
+    padding: 18px;
+    border-radius: 5px;
+    border: 1px solid #303747;
+}
+
+.contact-links a:hover {
+    border-color: #a6f36b;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #11151d;
+    color: #aaa;
+}
+
+/* Portfolio Assistant */
+
+#chatButton {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #a6f36b;
+    color: #111;
+    border: none;
+    padding: 15px 20px;
+    border-radius: 30px;
+    cursor: pointer;
+    font-weight: bold;
+    z-index: 10;
+}
+
+#chatBox {
+    display: none;
+    position: fixed;
+    bottom: 80px;
+    right: 20px;
+    width: 340px;
+    height: 450px;
+    background: #171c27;
+    border: 1px solid #a6f36b;
+    border-radius: 12px;
+    overflow: hidden;
+    z-index: 20;
+}
+
+.chat-header {
+    background: #a6f36b;
+    color: black;
+    padding: 16px;
+    font-weight: bold;
+    display: flex;
+    justify-content: space-between;
+}
+
+.chat-header button {
+    border: none;
+    background: transparent;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+#messages {
+    height: 335px;
+    overflow-y: auto;
+    padding: 15px;
+}
+
+.bot, .user {
+    padding: 12px;
+    margin-bottom: 12px;
+    border-radius: 8px;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.bot {
+    background: #283142;
+}
+
+.user {
+    background: #a6f36b;
+    color: black;
+    text-align: right;
+}
+
+#chatForm {
+    display: flex;
+    padding: 10px;
+    gap: 5px;
+}
+
+#userInput {
+    flex: 1;
+    min-width: 0;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+}
+
+#chatForm button {
+    padding: 10px;
+    background: #a6f36b;
+    border: none;
+    cursor: pointer;
+}
+
+@media(max-width: 700px) {
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav a {
+        margin: 0 5px;
+        font-size: 12px;
+    }
+
+    .hero h1 {
+        font-size: 42px;
+    }
+
+    .cards, .projects {
+        grid-template-columns: 1fr;
+    }
+
+    #chatBox {
+        width: calc(100% - 30px);
+        right: 15px;
+    }
+}
